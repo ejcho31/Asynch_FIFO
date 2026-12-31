@@ -20,7 +20,7 @@ module rptr_handler#(
 		if(!rst_n)begin
 			b_rptr <= 0;
 			g_rptr <= 0;
-			emptyflag <= 0;
+			emptyflag <= 1;
 		end else begin
 			b_rptr <= b_rptr_next;
 			g_rptr <= g_rptr_next;
