@@ -1,12 +1,14 @@
 
-module 2ffsynch(
+module 2ffsynch #(
+	parameter REG_WIDTH = 3
+)(
 input clk,
-input [3:0] din,
+input [REG_WIDTH:0] din,
 input rst_n,
-output [3:0] dout
+output [REG_WIDTH:0] dout
 
 );
-	reg [3:0] ffcon; //connects the 2 flipflops
+	reg [REG_WIDTH:0] ffcon; //connects the 2 flipflops
 	always @(posedge clk)begin
 		if(!rst_n)begin
 			ffcon <= 0;
